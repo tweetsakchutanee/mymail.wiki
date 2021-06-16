@@ -1,0 +1,1 @@
+[![Repo Sync Stalls](https://github.com/github/docs/actions/workflows/repo-sync-stalls.yml/badge.svg?branch=%23268-active-language-display)](https://github.com/github/docs/actions/workflows/repo-sync-stalls.yml)
